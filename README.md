@@ -8,7 +8,7 @@ I hope to develop applications that are useful in real life.
 <img src="https://img.shields.io/badge/Python-175DDC?style=flat-square&logo=Python&logoColor=blue"/>  <img src="https://img.shields.io/badge/Pytorch-EE4C2C?style=flat-square&logo=Pytorch&logoColor=yellow"/>  <img src="https://img.shields.io/badge/Flask-F5792A?style=flat-square&logo=Flask&logoColor=white"/>
 
 ### Portfolio
-Linkedin[https://anchang8.github.io/](https://www.linkedin.com/in/changhyeonan/)
+[Linkedin](https://www.linkedin.com/in/changhyeonan/)
 
 
 <!--BaekJoon Online Judge-->
